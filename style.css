@@ -1,0 +1,291 @@
+
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #173b67;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h1 {
+    font-size: 30px;
+}
+
+.logo p {
+    color: #c8dafa;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Main layout using CSS Grid */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    padding: 30px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #173b67;
+    margin-bottom: 15px;
+}
+
+/* Welcome section */
+.welcome {
+    background-color: #dcecff;
+    padding: 40px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #173b67;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #2865a5;
+}
+
+/* Course cards using Flexbox */
+.course-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    flex: 1 1 200px;
+    background-color: #f4f7fb;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 15px;
+}
+
+.course-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.course-card h3,
+.course-card p,
+.course-card a {
+    margin: 10px 15px;
+}
+
+.course-card a,
+.resource-card a {
+    color: #1764a0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.course-card a:hover,
+.resource-card a:hover {
+    text-decoration: underline;
+}
+
+/* Resource cards using CSS Grid */
+.resource-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.resource-card {
+    background-color: #eaf2fc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.resource-card h3 {
+    color: #173b67;
+    margin-bottom: 10px;
+}
+
+/* Featured image */
+.featured-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+    color: #666;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Video and audio */
+video {
+    margin: 10px 0 20px;
+    border-radius: 8px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Sidebar */
+aside {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    height: fit-content;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+aside h2 {
+    color: #173b67;
+    margin-bottom: 20px;
+}
+
+aside h3 {
+    margin-top: 20px;
+    color: #2865a5;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+aside li {
+    margin-bottom: 10px;
+}
+
+aside a {
+    color: #1764a0;
+}
+
+/* Footer */
+footer {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+/* Tablet responsive design */
+@media (max-width: 900px) {
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .resource-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image {
+        height: 200px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+}
